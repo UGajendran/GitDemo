@@ -1,1 +1,4 @@
-<note> Hello from master branch</note>
+<messages>
+    <message>Hello from master</message>
+    <message>Hello from GitWork branch</message>
+</messages>
